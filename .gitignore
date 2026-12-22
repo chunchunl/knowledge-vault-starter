@@ -1,0 +1,12 @@
+.kb-cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.obsidian/
+.DS_Store
+private/
+attachments/
